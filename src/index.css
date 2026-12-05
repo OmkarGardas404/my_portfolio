@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", monospace;
+  --font-retro: "VT323", monospace;
+
+  --color-ink: #1a1c2c;
+  --color-ink-deep: #0d0e1a;
+  --color-panel: #262a45;
+  --color-line: #5d6a9c;
+  --color-muted: #c3cbe8;
+  --color-gold: #ffcd75;
+  --color-crimson: #b13e53;
+  --color-lime: #a7f070;
+  --color-cyan: #73eff7;
+  --color-sky: #41a6f6;
+
+  --shadow-pixel: 8px 8px 0 #0d0e1a;
+  --shadow-pixel-sm: 5px 5px 0 #0d0e1a;
+
+  --animate-blink: blink 1s steps(1) infinite;
+
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-ink font-retro text-2xl text-white;
+  }
+}
