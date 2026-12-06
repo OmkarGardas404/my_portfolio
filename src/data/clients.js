@@ -1,0 +1,1 @@
+export const clients = ['[CLIENT A]', '[CLIENT B]', '[CLIENT C]']

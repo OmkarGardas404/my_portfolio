@@ -1,0 +1,32 @@
+export const projects = [
+  {
+    world: 'WORLD 1-1',
+    name: '[PROJECT ONE]',
+    desc: '[Two lines on what the project is and the problem it solved.]',
+    role: '[Your role]',
+    tech: ['React', 'Redux Toolkit', 'Node.js', 'MongoDB'],
+    result: '[A real result, e.g. cut page load by 40%]',
+    client: '[CLIENT A]',
+    image: '/projects/project-one.png',
+  },
+  {
+    world: 'WORLD 1-2',
+    name: '[PROJECT TWO]',
+    desc: '[Two lines on what the project is and the problem it solved.]',
+    role: '[Your role]',
+    tech: ['React', 'Express', 'MongoDB'],
+    result: '[A real result]',
+    client: '[CLIENT B]',
+    image: '/projects/project-two.png',
+  },
+  {
+    world: 'WORLD 1-3',
+    name: '[PROJECT THREE]',
+    desc: '[Two lines on what the project is and the problem it solved.]',
+    role: '[Your role]',
+    tech: ['Node.js', 'Express', 'MongoDB'],
+    result: '[A real result]',
+    client: '[CLIENT C]',
+    image: '/projects/project-three.png',
+  },
+]
