@@ -30,3 +30,14 @@
     @apply bg-ink font-retro text-2xl text-white;
   }
 }
+
+@layer base {
+  body {
+    @apply bg-ink font-retro text-2xl text-white;
+    background-image:
+      radial-gradient(#5d6a9c 1px, transparent 1.5px),
+      radial-gradient(#3b4270 1px, transparent 1.5px);
+    background-size: 90px 90px, 47px 47px;
+    background-position: 0 0, 20px 30px;
+  }
+}
